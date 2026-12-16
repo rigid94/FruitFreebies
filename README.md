@@ -4,6 +4,8 @@ Free stuff near you on the GTA VI phone, for [FruitBasket](https://github.com/ha
 
 ![icon](icon.png)
 
+![FruitFreebies' Settings page on the phone in GTA VI](docs/settings.jpg)
+
 It lists what people are giving away around your ZIP code, newest first, shows each listing with its photos, opens
 the listing's page in the PS5's browser, and puts a toast on screen while you play when something new is listed.
 
