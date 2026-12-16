@@ -1,0 +1,5 @@
+{"posts": [
+  {"post_id": "9010", "title": "Blue sofa, three seats", "content": "Comfy.", "date": "2026-12-16T00:10:00", "type": "offer", "outcome": null, "latitude": 40.7527, "longitude": -73.9772, "photos": null, "url": "https://trashnothing.com/post/9010/blue-sofa"},
+  {"post_id": "9011", "title": "Desk lamp", "content": "Works.", "date": "2026-12-16T00:08:00", "type": "offer", "outcome": null, "latitude": 40.75, "longitude": -73.99, "photos": null, "url": "https://trashnothing.com/post/9011/desk-lamp"},
+  {"post_id": 9001, "title": "Oak bookshelf – 5 shelves (Chelsea)", "content": "Solid oak.", "date": "2026-12-15T23:46:00", "type": "offer", "outcome": null, "latitude": 40.7465, "longitude": -74.0014, "photos": null, "url": "https://trashnothing.com/post/9001/oak-bookshelf-5-shelves-chelsea"}
+ ], "num_posts": 3, "page": 1, "per_page": 24, "num_pages": 1}

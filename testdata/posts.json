@@ -1,0 +1,25 @@
+{
+  "posts": [
+    {"post_id": 9001, "source": "trashnothing", "group_id": null, "user_id": 11, "title": "Oak bookshelf – 5 shelves (Chelsea)",
+     "content": "Solid oak, a few scratches.\nMust pick up this week ~ ground floor. 😀", "date": "2026-12-15T23:46:00", "type": "offer", "outcome": null,
+     "latitude": 40.7465, "longitude": -74.0014, "footer": null, "expiration": "2027-01-15T23:46:00", "reselling": null,
+     "url": "https://trashnothing.com/post/9001/oak-bookshelf-5-shelves-chelsea", "repost_count": 0,
+     "photos": [
+       {"photo_id": "a-1", "thumbnail": "https://trashnothing.com/img/2026-12-15/a1.90x120.jpg", "url": "https://trashnothing.com/img/2026-12-15/a1.375x500.jpg",
+        "images": [{"url": "https://trashnothing.com/img/2026-12-15/a1.90x120.jpg", "width": 90, "height": 120},
+                   {"url": "https://trashnothing.com/img/2026-12-15/a1.180x240.jpg", "width": 180, "height": 240},
+                   {"url": "https://trashnothing.com/img/2026-12-15/a1.270x360.jpg", "width": 270, "height": 360},
+                   {"url": "https://trashnothing.com/img/2026-12-15/a1.375x500.jpg", "width": 375, "height": 500}]},
+       {"photo_id": "a-2", "thumbnail": "https://trashnothing.com/img/2026-12-15/a2.90x120.jpg", "url": "https://trashnothing.com/img/2026-12-15/a2.375x500.jpg"}]},
+    {"post_id": "9002", "source": "open_archive_groups", "group_id": "81", "user_id": "12", "title": "Box of kids' books",
+     "content": "", "date": "2026-12-15T21:00:00", "type": "offer", "outcome": null,
+     "latitude": null, "longitude": null, "footer": "Group rules: be kind.", "photos": null, "expiration": null, "reselling": null,
+     "url": "https://trashnothing.com/post/9002/box-of-kids-books", "repost_count": 1},
+    {"post_id": "9003", "source": "trashnothing", "group_id": null, "user_id": "13", "title": "Working microwave {800 W}",
+     "content": "Panasonic, \"works well\". [Brooklyn]", "date": "2026-12-13T00:00:00", "type": "offer", "outcome": null,
+     "latitude": 40.6782, "longitude": -73.9442, "footer": null, "photos": [], "expiration": null, "reselling": null,
+     "url": "https://example.com/not-trashnothing", "repost_count": 0},
+    {"post_id": "9004", "title": "Looking for a desk", "content": "wanted", "date": "2026-12-15T23:50:00", "type": "wanted", "url": "https://trashnothing.com/post/9004/x"}
+  ],
+  "num_posts": 27, "page": 1, "per_page": 24, "num_pages": 2, "start_index": 1, "end_index": 24, "group_ids": ["81"], "last_listings_view": null
+}
