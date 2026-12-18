@@ -48,7 +48,7 @@ or 60 minutes) and alert words: with `couch, bike` only new listings that mentio
 
 ## Building
 
-Needs FruitBasket's source (v0.3.0) next to this folder, or `FRUITBASKET=/path/to/FruitBasket`, and the
+Needs FruitBasket's source (v0.3.3) next to this folder, or `FRUITBASKET=/path/to/FruitBasket`, and the
 [PS5 payload SDK](https://github.com/ps5-payload-dev/sdk).
 
 ```
