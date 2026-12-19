@@ -16,7 +16,7 @@ from phonekit.ui import *
 
 ICON = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'icon.png')   # our own drawing: make_icon.py
 TABS = [('Freebies', 'home'), ('Settings', 'sliders')]
-app = App(name='FruitFreebies', slug='freebies', glyph='APP_ICON_MAP_SMALL', icon=ICON, version='0.1.1', author='rigid94',
+app = App(name='FruitFreebies', slug='freebies', glyph='APP_ICON_MAP_SMALL', icon=ICON, version='0.1.2', author='rigid94',
           description='Free stuff near you from Trash Nothing, with alerts for new listings',
           parents={2: 0}, **look.app_args(len(TABS)))
 
